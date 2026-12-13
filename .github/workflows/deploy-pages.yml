@@ -34,7 +34,7 @@ jobs:
         run: bun run build
 
       - name: Verify static entry point
-        run: test -f dist/output/public/index.html
+        run: test -f .output/public/index.html
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
@@ -42,7 +42,7 @@ jobs:
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .output/client
+          path: .output/public
 
   deploy:
     environment:
