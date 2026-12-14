@@ -33,6 +33,32 @@ export const projects: { name: string; status: string; description: string; feat
     tech: ["HTML", "CSS", "JavaScript", "Python Flask", "MySQL"],
   },
 ];
+  {
+    name: "E-Voting System",
+    status: "Academic Guided Project",
+    description:
+      "An online voting system designed to simplify the voting process through digital voter registration, login and vote casting.",
+    features: [
+      "Voter registration",
+      "Secure login",
+      "Online vote casting",
+      "Database management",
+    ],
+    tech: ["HTML", "CSS", "JavaScript", "Database"],
+  },
+  {
+    name: "Machine Learning-Based Chatbot for Disease Detection",
+    status: "Academic Guided Project",
+    description:
+      "A chatbot-based academic project that uses machine learning concepts to collect user symptoms and predict possible diseases.",
+    features: [
+      "Chatbot interaction",
+      "Symptom collection",
+      "Disease prediction",
+      "Health information",
+    ],
+    tech: ["Python", "Machine Learning"],
+  },
 
 // Add certifications as { name, issuer, year, link }
 export const certifications: { name: string; issuer: string; year: string; link?: string }[] = [
