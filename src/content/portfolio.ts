@@ -4,7 +4,7 @@ export const profile = {
   title: "Aspiring Python Developer | Software Engineer",
   about:
     "I am a Computer Science and Engineering student passionate about software development and technology. I have knowledge of Python, SQL, HTML and CSS. I enjoy learning new technologies, solving problems and developing practical applications. I am currently improving my programming and development skills while working on real-world projects. I am looking for an opportunity to begin my career in the IT industry and contribute to meaningful projects.",
-  resumeUrl: "#", // e.g. "/resume.pdf" placed in the public folder
+  resumeUrl: "/downloads/malavika-kurmachalam-resume.pdf", // e.g. "/resume.pdf" placed in the public folder
   email: "kurmachalammalavika@gmail.com",
   linkedin: "https://www.linkedin.com/in/malavika-kurmachalam-9592912bb/",
   github: "https://github.com/malavikakurmachalam",
