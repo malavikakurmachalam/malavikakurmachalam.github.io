@@ -144,9 +144,23 @@ function Index() {
             </div>
           ) : (
             <div className="grid gap-6 md:grid-cols-2">
-              {certifications.map((c) => (
-                <div key={c.name} className={card}><h3 className="font-semibold">{c.name}</h3><p className="text-sm text-muted-foreground">{c.issuer} · {c.year}</p></div>
-              ))}
+             {certifications.map((c) => (
+  <a
+    key={c.name}
+    href={c.link}
+    target="_blank"
+    rel="noopener noreferrer"
+    className={`${card} block cursor-pointer`}
+  >
+    <h3 className="font-semibold">{c.name}</h3>
+    <p className="text-sm text-muted-foreground">
+      {c.issuer} {c.year && `· ${c.year}`}
+    </p>
+    <span className="mt-4 inline-block text-sm font-semibold text-primary">
+      View Certificate →
+    </span>
+  </a>
+))}
             </div>
           )}
         </Section>
