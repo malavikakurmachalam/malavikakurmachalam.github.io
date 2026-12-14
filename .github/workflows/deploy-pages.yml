@@ -32,10 +32,13 @@ jobs:
       - name: Build static site
         run: bun run build
 
-      - name: Verify static entry point and resume
+      - name: Verify static entry point, resume and certificates
         run: |
-          test -f dist/client/index.html
+          test -f dist/client/index.html 
           cmp public/downloads/malavika-kurmachalam-resume.pdf dist/client/downloads/malavika-kurmachalam-resume.pdf
+          test -f dist/client/certificates/Gen\ AI\ Hackathon.pdf
+          test -f dist/client/certificates/IETE_MC_Participation_certificate_KMALAVIKA.pdf
+          test -f dist/client/certificates/Udemy.pdf
 
       - name: Set up GitHub Pages
         uses: actions/configure-pages@v5
