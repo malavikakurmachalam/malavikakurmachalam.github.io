@@ -32,7 +32,7 @@ export const projects: { name: string; status: string; description: string; feat
     ],
     tech: ["HTML", "CSS", "JavaScript", "Python Flask", "MySQL"],
   },
-];
+
   {
     name: "E-Voting System",
     status: "Academic Guided Project",
@@ -58,7 +58,8 @@ export const projects: { name: string; status: string; description: string; feat
       "Health information",
     ],
     tech: ["Python", "Machine Learning"],
-  },
+  }
+  ];  
 
 // Add certifications as { name, issuer, year, link }
 export const certifications: { name: string; issuer: string; year: string; link?: string }[] = [
