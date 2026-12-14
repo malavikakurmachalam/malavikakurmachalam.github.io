@@ -59,7 +59,7 @@ export const projects: { name: string; status: string; description: string; feat
     ],
     tech: ["Python", "Machine Learning"],
   }
-  ];  
+  ]; 
 
 // Add certifications as { name, issuer, year, link }
 export const certifications: { name: string; issuer: string; year: string; link?: string }[] = [
