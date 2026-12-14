@@ -35,4 +35,23 @@ export const projects: { name: string; status: string; description: string; feat
 ];
 
 // Add certifications as { name, issuer, year, link }
-export const certifications: { name: string; issuer: string; year: string; link?: string }[] = [];
+export const certifications: { name: string; issuer: string; year: string; link?: string }[] = [
+  {
+    name: "Gen AI Hackathon",
+    issuer: "",
+    year: "",
+    link: "/certificates/Gen%20AI%20Hackathon.pdf",
+  },
+  {
+    name: "IETE MC Participation Certificate",
+    issuer: "IETE",
+    year: "",
+    link: "/certificates/IETE_MC_Participation_certificate_K.MALAVIKA.pdf",
+  },
+  {
+    name: "Udemy Certificate",
+    issuer: "Udemy",
+    year: "",
+    link: "/certificates/Udemy.pdf",
+  },
+];
